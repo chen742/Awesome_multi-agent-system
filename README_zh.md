@@ -6,7 +6,7 @@
 
 **大语言模型（LLM）驱动的多智能体系统（MAS）论文合集 —— 精选、分类、持续更新。**
 
-[![Papers](https://img.shields.io/badge/Papers-459-blue)](#-目录)
+[![Papers](https://img.shields.io/badge/Papers-461-blue)](#-目录)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/chen742/Awesome_multi-agent-system)](https://github.com/chen742/Awesome_multi-agent-system/commits)
 [![GitHub Stars](https://img.shields.io/github/stars/chen742/Awesome_multi-agent-system?style=social)](https://github.com/chen742/Awesome_multi-agent-system/stargazers)
@@ -27,7 +27,7 @@
 ## 🔥 最新动态
 
 - **[2026/09]** 🤖 为必读论文和近期论文添加一句话总结（💡）、分类体系图与趋势图，并上线每日 arXiv 追踪（自动以 Issue 形式推荐新论文）。
-- **[2026/09]** 🎉 仓库上线，收录 459 篇精选论文，覆盖 20+ 个类别！
+- **[2026/09]** 🎉 仓库上线，收录 461 篇精选论文，覆盖 20+ 个类别！
 
 ## 🗺️ 分类体系
 
@@ -412,6 +412,8 @@
 
 ### Memory & Context Sharing
 
+- `[2026/11]` **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**. *Yunzhe Wang et al.* ![arXiv 2026](https://img.shields.io/badge/arXiv_2026-lightgrey) [[Paper](https://arxiv.org/abs/2611.10439)]
+  <br>💡 Proposes MixUA, which distills user-agent trajectories into lessons and scopes each one to a user-agent pair, user, agent or everyone, plus CrossLearnBench with preference and privacy probes.
 - `[2026/09]` **Collaborative Memory for Multi-Agent VLM Systems**. *Huixin Zhang et al.* ![arXiv 2026](https://img.shields.io/badge/arXiv_2026-lightgrey) [[Paper](https://arxiv.org/abs/2609.17921)]
   <br>💡 Proposes a collaborative memory design for multi-agent VLM systems with local cache, shared working memory and persistent storage linking claims to visual evidence.
 - `[2026/09]` **AIM: A Privacy-Aware Interoperable Memory Framework for Multi-Agent Multi-User LLM Systems**. *Zachary Johnson et al.* ![arXiv 2026](https://img.shields.io/badge/arXiv_2026-lightgrey) [[Paper](https://arxiv.org/abs/2609.12320)]
@@ -669,6 +671,8 @@
 
 - `[2026/07]` **AgentSociety 2: An Integrated Research Environment for Executable Social Science**. *Jinghua Piao et al.* ![arXiv 2026](https://img.shields.io/badge/arXiv_2026-lightgrey) [[Paper](https://arxiv.org/abs/2607.11895)] [[Code](https://github.com/tsinghua-fib-lab/AgentSociety)] ![Stars](https://img.shields.io/github/stars/tsinghua-fib-lab/AgentSociety?style=social)
   <br>💡 Presents AgentSociety 2, an integrated research environment where AI social scientists and simulated participants support end-to-end executable social science studies.
+- `[2025/09]` **Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations**. *Yunzhe Wang et al.* ![EMNLP 2025](https://img.shields.io/badge/EMNLP_2025-blue) [[Paper](https://arxiv.org/abs/2509.16457)] [[Code](https://github.com/HATS-ICT/PersonaEvolve)] [[Project](https://hats-ict.github.io/peba-asi/)] ![Stars](https://img.shields.io/github/stars/HATS-ICT/PersonaEvolve?style=social)
+  <br>💡 Introduces PersonaEvolve, an LLM-based optimizer that rewrites agent personas until a simulated crowd's collective behavior matches expert expectations, tested on an active shooter incident simulation.
 - `[2025/05]` **YuLan-OneSim: Towards the Next Generation of Social Simulator with Large Language Models**. *Lei Wang et al.* ![arXiv 2025](https://img.shields.io/badge/arXiv_2025-lightgrey) [[Paper](https://arxiv.org/abs/2505.07581)]
 - `[2025/04]` **SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users**. *Xinnong Zhang et al.* ![arXiv 2025](https://img.shields.io/badge/arXiv_2025-lightgrey) [[Paper](https://arxiv.org/abs/2504.10157)]
 - `[2025/04]` **MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations**. *Genglin Liu et al.* ![arXiv 2025](https://img.shields.io/badge/arXiv_2025-lightgrey) [[Paper](https://arxiv.org/abs/2504.07830)]

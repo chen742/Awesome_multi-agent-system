@@ -3000,3 +3000,19 @@
   arxiv: '2312.11970'
   year: 2024
   category: survey-topic
+- title: Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations
+  authors: Yunzhe Wang et al.
+  venue: EMNLP 2025
+  arxiv: '2509.16457'
+  year: 2025
+  code: https://github.com/HATS-ICT/PersonaEvolve
+  project: https://hats-ict.github.io/peba-asi/
+  category: app-social
+  tldr: Introduces PersonaEvolve, an LLM-based optimizer that rewrites agent personas until a simulated crowd's collective behavior matches expert expectations, tested on an active shooter incident simulation.
+- title: Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction
+  authors: Yunzhe Wang et al.
+  venue: arXiv 2026
+  arxiv: '2611.10439'
+  year: 2026
+  category: memory
+  tldr: Proposes MixUA, which distills user-agent trajectories into lessons and scopes each one to a user-agent pair, user, agent or everyone, plus CrossLearnBench with preference and privacy probes.
